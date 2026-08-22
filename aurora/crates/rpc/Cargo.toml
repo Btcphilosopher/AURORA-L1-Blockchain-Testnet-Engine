@@ -1,0 +1,19 @@
+[package]
+name = "aurora-rpc"
+version = "0.1.0"
+edition = "2021"
+authors = ["Aurora Protocol Architects <core@aurora.network>"]
+description = "JSON-RPC 2.0 and WebSocket API handlers for Aurora L1"
+
+[dependencies]
+aurora-primitives = { path = "../primitives" }
+aurora-accounts = { path = "../accounts" }
+aurora-transaction = { path = "../transaction" }
+aurora-block-production = { path = "../block-production" }
+aurora-state = { path = "../state" }
+aurora-mempool = { path = "../mempool" }
+aurora-validator = { path = "../validator" }
+serde = { workspace = true }
+serde_json = { workspace = true }
+tokio = { workspace = true }
+async-trait = { workspace = true }

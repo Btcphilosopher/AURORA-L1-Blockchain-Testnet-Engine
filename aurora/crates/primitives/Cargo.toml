@@ -1,0 +1,15 @@
+[package]
+name = "aurora-primitives"
+version = "0.1.0"
+edition = "2021"
+authors = ["Aurora Protocol Architects <core@aurora.network>"]
+description = "Core primitive types, addresses, hashes, and consensus identifiers for Aurora L1"
+
+[dependencies]
+serde = { workspace = true }
+serde_json = { workspace = true }
+bincode = { workspace = true }
+blake3 = { workspace = true }
+hex = { workspace = true }
+bs58 = { workspace = true }
+thiserror = { workspace = true }

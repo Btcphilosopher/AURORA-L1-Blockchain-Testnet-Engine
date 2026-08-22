@@ -1,0 +1,18 @@
+[package]
+name = "aurora-genesis"
+version = "0.1.0"
+edition = "2021"
+authors = ["Aurora Protocol Architects <core@aurora.network>"]
+description = "Deterministic genesis generation, state initialization, and genesis hash for Aurora L1"
+
+[dependencies]
+aurora-primitives = { path = "../primitives" }
+aurora-accounts = { path = "../accounts" }
+aurora-state = { path = "../state" }
+aurora-validator = { path = "../validator" }
+aurora-block-production = { path = "../block-production" }
+aurora-crypto = { path = "../crypto" }
+serde = { workspace = true }
+serde_json = { workspace = true }
+bincode = { workspace = true }
+thiserror = { workspace = true }

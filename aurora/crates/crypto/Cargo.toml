@@ -1,0 +1,15 @@
+[package]
+name = "aurora-crypto"
+version = "0.1.0"
+edition = "2021"
+authors = ["Aurora Protocol Architects <core@aurora.network>"]
+description = "Ed25519 signatures, BLAKE3 / SHA-256 hashing, and domain separation for Aurora L1"
+
+[dependencies]
+aurora-primitives = { path = "../primitives" }
+ed25519-dalek = { workspace = true }
+blake3 = { workspace = true }
+sha2 = { workspace = true }
+rand = { workspace = true }
+serde = { workspace = true }
+thiserror = { workspace = true }

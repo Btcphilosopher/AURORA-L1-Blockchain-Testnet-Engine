@@ -1,0 +1,21 @@
+[package]
+name = "aurora-cli"
+version = "0.1.0"
+edition = "2021"
+authors = ["Aurora Protocol Architects <core@aurora.network>"]
+description = "Command-line interface tool for Aurora L1 blockchain"
+
+[[bin]]
+name = "aurora"
+path = "src/main.rs"
+
+[dependencies]
+aurora-primitives = { path = "../primitives" }
+aurora-crypto = { path = "../crypto" }
+aurora-wallet = { path = "../wallet" }
+aurora-transaction = { path = "../transaction" }
+aurora-genesis = { path = "../genesis" }
+clap = { workspace = true }
+serde_json = { workspace = true }
+tokio = { workspace = true }
+anyhow = { workspace = true }

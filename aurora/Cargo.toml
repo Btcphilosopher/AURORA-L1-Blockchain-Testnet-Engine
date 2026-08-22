@@ -1,0 +1,70 @@
+[workspace]
+members = [
+    "crates/primitives",
+    "crates/crypto",
+    "crates/core",
+    "crates/accounts",
+    "crates/transaction",
+    "crates/state",
+    "crates/storage",
+    "crates/execution",
+    "crates/staking",
+    "crates/validator",
+    "crates/consensus",
+    "crates/block-production",
+    "crates/mempool",
+    "crates/networking",
+    "crates/finality",
+    "crates/rpc",
+    "crates/wallet",
+    "crates/genesis",
+    "crates/cli",
+    "node",
+]
+resolver = "2"
+
+[workspace.package]
+version = "0.1.0"
+authors = ["Aurora Protocol Architects <core@aurora.network>"]
+edition = "2021"
+license = "Apache-2.0"
+repository = "https://github.com/aurora-protocol/aurora-l1"
+
+[workspace.dependencies]
+tokio = { version = "1.37", features = ["full"] }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+bincode = "1.3"
+ed25519-dalek = { version = "2.1", features = ["rand_core", "serde"] }
+sha2 = "0.10"
+blake3 = { version = "1.5", features = ["serde"] }
+rand = "0.8"
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter", "json"] }
+thiserror = "1.0"
+anyhow = "1.0"
+parking_lot = "0.12"
+async-trait = "0.1"
+rayon = "1.10"
+clap = { version = "4.5", features = ["derive", "cargo"] }
+rocksdb = { version = "0.22", default-features = false, features = ["lz4"] }
+futures = "0.3"
+bytes = "1.6"
+hex = "0.4"
+bs58 = "0.5"
+chrono = { version = "0.4", features = ["serde"] }
+prometheus = "0.13"
+crossbeam-channel = "0.5"
+dashmap = "5.5"
+
+[profile.release]
+opt-level = 3
+lto = "fat"
+codegen-units = 1
+panic = "abort"
+overflow-checks = true
+strip = true
+
+[profile.bench]
+opt-level = 3
+debug = true

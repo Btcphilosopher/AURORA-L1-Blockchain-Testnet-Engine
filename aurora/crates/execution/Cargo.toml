@@ -1,0 +1,19 @@
+[package]
+name = "aurora-execution"
+version = "0.1.0"
+edition = "2021"
+authors = ["Aurora Protocol Architects <core@aurora.network>"]
+description = "Parallel DAG execution scheduler, conflict analyzer, and state transitions for Aurora L1"
+
+[dependencies]
+aurora-primitives = { path = "../primitives" }
+aurora-accounts = { path = "../accounts" }
+aurora-transaction = { path = "../transaction" }
+aurora-state = { path = "../state" }
+aurora-crypto = { path = "../crypto" }
+serde = { workspace = true }
+serde_json = { workspace = true }
+bincode = { workspace = true }
+rayon = { workspace = true }
+thiserror = { workspace = true }
+parking_lot = { workspace = true }

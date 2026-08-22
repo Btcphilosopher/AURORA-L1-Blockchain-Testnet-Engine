@@ -1,0 +1,6 @@
+{
+  "name": "AURORA L1 Blockchain & Testnet Engine",
+  "description": "High-performance Proof-of-Stake Layer-1 blockchain with parallel execution, BFT fast finality, verifiable sequential clock, and native AURA tokenomics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

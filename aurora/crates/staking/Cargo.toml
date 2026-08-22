@@ -1,0 +1,13 @@
+[package]
+name = "aurora-staking"
+version = "0.1.0"
+edition = "2021"
+authors = ["Aurora Protocol Architects <core@aurora.network>"]
+description = "Stake accounts, delegation, commission schedules, and rewards for Aurora L1"
+
+[dependencies]
+aurora-primitives = { path = "../primitives" }
+aurora-crypto = { path = "../crypto" }
+serde = { workspace = true }
+serde_json = { workspace = true }
+thiserror = { workspace = true }

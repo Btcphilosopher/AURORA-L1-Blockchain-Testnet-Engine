@@ -1,0 +1,36 @@
+[package]
+name = "aurora-node"
+version = "0.1.0"
+edition = "2021"
+authors = ["Aurora Protocol Architects <core@aurora.network>"]
+description = "Full node and validator daemon for Aurora Layer-1 blockchain"
+
+[[bin]]
+name = "aurora-node"
+path = "src/main.rs"
+
+[dependencies]
+aurora-primitives = { path = "../crates/primitives" }
+aurora-crypto = { path = "../crates/crypto" }
+aurora-core = { path = "../crates/core" }
+aurora-accounts = { path = "../crates/accounts" }
+aurora-transaction = { path = "../crates/transaction" }
+aurora-state = { path = "../crates/state" }
+aurora-storage = { path = "../crates/storage" }
+aurora-execution = { path = "../crates/execution" }
+aurora-staking = { path = "../crates/staking" }
+aurora-validator = { path = "../crates/validator" }
+aurora-consensus = { path = "../crates/consensus" }
+aurora-block-production = { path = "../crates/block-production" }
+aurora-mempool = { path = "../crates/mempool" }
+aurora-networking = { path = "../crates/networking" }
+aurora-finality = { path = "../crates/finality" }
+aurora-rpc = { path = "../crates/rpc" }
+aurora-genesis = { path = "../crates/genesis" }
+tokio = { workspace = true }
+tracing = { workspace = true }
+tracing-subscriber = { workspace = true }
+clap = { workspace = true }
+anyhow = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }

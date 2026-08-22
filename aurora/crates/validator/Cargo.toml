@@ -1,0 +1,13 @@
+[package]
+name = "aurora-validator"
+version = "0.1.0"
+edition = "2021"
+authors = ["Aurora Protocol Architects <core@aurora.network>"]
+description = "Validator set management and stake-weighted leader schedule for Aurora L1"
+
+[dependencies]
+aurora-primitives = { path = "../primitives" }
+aurora-crypto = { path = "../crypto" }
+serde = { workspace = true }
+serde_json = { workspace = true }
+thiserror = { workspace = true }

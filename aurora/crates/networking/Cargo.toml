@@ -1,0 +1,18 @@
+[package]
+name = "aurora-networking"
+version = "0.1.0"
+edition = "2021"
+authors = ["Aurora Protocol Architects <core@aurora.network>"]
+description = "P2P networking, gossip protocol, and block/tx/vote propagation for Aurora L1"
+
+[dependencies]
+aurora-primitives = { path = "../primitives" }
+aurora-block-production = { path = "../block-production" }
+aurora-transaction = { path = "../transaction" }
+aurora-consensus = { path = "../consensus" }
+serde = { workspace = true }
+serde_json = { workspace = true }
+bincode = { workspace = true }
+tokio = { workspace = true }
+parking_lot = { workspace = true }
+thiserror = { workspace = true }

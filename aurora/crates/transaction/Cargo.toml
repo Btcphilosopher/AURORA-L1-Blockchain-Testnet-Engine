@@ -1,0 +1,15 @@
+[package]
+name = "aurora-transaction"
+version = "0.1.0"
+edition = "2021"
+authors = ["Aurora Protocol Architects <core@aurora.network>"]
+description = "Compact binary transaction format, instructions, and access lists for Aurora L1"
+
+[dependencies]
+aurora-primitives = { path = "../primitives" }
+aurora-crypto = { path = "../crypto" }
+aurora-accounts = { path = "../accounts" }
+serde = { workspace = true }
+serde_json = { workspace = true }
+bincode = { workspace = true }
+thiserror = { workspace = true }

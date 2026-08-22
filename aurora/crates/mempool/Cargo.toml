@@ -1,0 +1,12 @@
+[package]
+name = "aurora-mempool"
+version = "0.1.0"
+edition = "2021"
+authors = ["Aurora Protocol Architects <core@aurora.network>"]
+description = "Lock-free transaction pool with priority fees and deduplication for Aurora L1"
+
+[dependencies]
+aurora-primitives = { path = "../primitives" }
+aurora-transaction = { path = "../transaction" }
+parking_lot = { workspace = true }
+thiserror = { workspace = true }

@@ -1,0 +1,58 @@
+{
+  "chain_id": "aurora-devnet",
+  "protocol_version": 1,
+  "slot_duration_ms": 400,
+  "epoch_length_slots": 50,
+  "initial_supply_sparks": 500000000000000000,
+  "min_validator_stake_sparks": 50000000000000,
+  "initial_inflation_rate_bps": 750,
+  "base_fee_sparks": 5000,
+  "compute_unit_cost_sparks": 1,
+  "treasury_address": "aura1treasuryqqqqqqqqqqqqqqqqqqqqqqqqqqqq4m9k9z",
+  "initial_accounts": [
+    {
+      "address": "aura1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqq4d7f8k",
+      "balance_sparks": 100000000000000000,
+      "owner": "aura1systemprogram11111111111111111111111111",
+      "nonce": 0
+    },
+    {
+      "address": "aura1faucet111111111111111111111111111111111",
+      "balance_sparks": 50000000000000000,
+      "owner": "aura1systemprogram11111111111111111111111111",
+      "nonce": 0
+    }
+  ],
+  "genesis_validators": [
+    {
+      "moniker": "aurora-val-alpha",
+      "pubkey": "aura1valalpha1111111111111111111111111111111",
+      "stake_sparks": 100000000000000,
+      "commission_rate_bps": 500
+    },
+    {
+      "moniker": "aurora-val-beta",
+      "pubkey": "aura1valbeta22222222222222222222222222222222",
+      "stake_sparks": 80000000000000,
+      "commission_rate_bps": 700
+    },
+    {
+      "moniker": "aurora-val-gamma",
+      "pubkey": "aura1valgamma3333333333333333333333333333333",
+      "stake_sparks": 75000000000000,
+      "commission_rate_bps": 400
+    },
+    {
+      "moniker": "aurora-val-delta",
+      "pubkey": "aura1valdelta4444444444444444444444444444444",
+      "stake_sparks": 60000000000000,
+      "commission_rate_bps": 800
+    },
+    {
+      "moniker": "aurora-val-epsilon",
+      "pubkey": "aura1valepsilon55555555555555555555555555555",
+      "stake_sparks": 50000000000000,
+      "commission_rate_bps": 300
+    }
+  ]
+}

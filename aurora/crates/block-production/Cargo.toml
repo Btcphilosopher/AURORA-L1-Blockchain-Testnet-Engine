@@ -1,0 +1,20 @@
+[package]
+name = "aurora-block-production"
+version = "0.1.0"
+edition = "2021"
+authors = ["Aurora Protocol Architects <core@aurora.network>"]
+description = "Leader block pipeline, verifiable clock ticks, and block packaging for Aurora L1"
+
+[dependencies]
+aurora-primitives = { path = "../primitives" }
+aurora-crypto = { path = "../crypto" }
+aurora-core = { path = "../core" }
+aurora-transaction = { path = "../transaction" }
+aurora-execution = { path = "../execution" }
+aurora-state = { path = "../state" }
+aurora-consensus = { path = "../consensus" }
+serde = { workspace = true }
+serde_json = { workspace = true }
+bincode = { workspace = true }
+thiserror = { workspace = true }
+chrono = { workspace = true }

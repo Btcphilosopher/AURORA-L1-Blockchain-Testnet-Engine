@@ -1,0 +1,15 @@
+[package]
+name = "aurora-consensus"
+version = "0.1.0"
+edition = "2021"
+authors = ["Aurora Protocol Architects <core@aurora.network>"]
+description = "BFT Proof-of-Stake consensus engine, fork choice, and slashing detection for Aurora L1"
+
+[dependencies]
+aurora-primitives = { path = "../primitives" }
+aurora-crypto = { path = "../crypto" }
+aurora-validator = { path = "../validator" }
+serde = { workspace = true }
+serde_json = { workspace = true }
+bincode = { workspace = true }
+thiserror = { workspace = true }

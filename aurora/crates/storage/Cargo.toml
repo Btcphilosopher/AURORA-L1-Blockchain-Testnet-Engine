@@ -1,0 +1,16 @@
+[package]
+name = "aurora-storage"
+version = "0.1.0"
+edition = "2021"
+authors = ["Aurora Protocol Architects <core@aurora.network>"]
+description = "Persistent KV storage abstraction, block stores, and snapshots for Aurora L1"
+
+[dependencies]
+aurora-primitives = { path = "../primitives" }
+aurora-accounts = { path = "../accounts" }
+aurora-transaction = { path = "../transaction" }
+serde = { workspace = true }
+serde_json = { workspace = true }
+bincode = { workspace = true }
+parking_lot = { workspace = true }
+thiserror = { workspace = true }

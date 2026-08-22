@@ -1,0 +1,22 @@
+[node]
+chain_id = "aurora-devnet"
+moniker = "aurora-val-beta"
+listen_addr = "127.0.0.1:9002"
+rpc_addr = "127.0.0.1:8555"
+ws_addr = "127.0.0.1:8556"
+data_dir = "./data/val2"
+
+[consensus]
+slot_duration_ms = 400
+vote_timeout_ms = 350
+min_supermajority_bps = 6667
+max_block_txs = 50000
+
+[mempool]
+max_capacity = 100000
+expiry_slots = 150
+min_gas_price_sparks = 1
+
+[logging]
+level = "info"
+format = "json"
